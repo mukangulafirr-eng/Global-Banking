@@ -676,7 +676,7 @@ async function registerWebhook(){
   } catch (e) { console.error('setWebhook failed:', e.message); }
 }
 
-app.listen(PORT, async () => {
+app.listen(PORT, '0.0.0.0', async () => {
   console.log(`Global Payment backend running on port ${PORT}`);
   console.log(`Static HTML dir: ${__dirname}`);
   console.log(`Data directory: ${DATA_DIR} ${IS_PERSISTENT ? '✅ PERSISTENT' : '⚠️  TEMPORARY'}`);
